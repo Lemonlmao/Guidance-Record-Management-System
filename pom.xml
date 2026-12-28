@@ -4,7 +4,7 @@
   <groupId>local.guidancedesk</groupId>
   <artifactId>guidancedesk</artifactId>
   <version>1.1.0</version>
-  <properties><maven.compiler.release>17</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding><h2.version>2.5.252</h2.version></properties>
+  <properties><maven.compiler.release>17</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding><h2.version>2.6.260</h2.version></properties>
   <dependencies><dependency><groupId>com.h2database</groupId><artifactId>h2</artifactId><version>${h2.version}</version></dependency></dependencies>
   <build><finalName>guidancedesk</finalName><plugins>
     <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.14.1</version></plugin>
